@@ -1,0 +1,67 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Django
+
+db.sqlite3
+*.log
+media/
+
+# Environment Variables
+
+.env
+
+# Terraform
+
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform Plan Files
+
+*.tfplan
+
+# IDE
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Docker
+
+*.tar
+
+# AWS Credentials
+
+.aws/
+
+# Python Testing
+
+.pytest_cache/
+.coverage
+
+# Misc
+
+*.bak
+*.tmp
